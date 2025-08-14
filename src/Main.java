@@ -1,5 +1,11 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        String text = "Hello, world!";
+
+        String[] parts = text.split(" ");
+
+        for (String part: parts){
+            System.out.println(part);
+        }
     }
 }
